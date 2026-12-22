@@ -76,6 +76,12 @@ python weather_app.py
 
 ![Кэш погоды](screenshots/08_weather_cache.png)
 
+### Репозиторий опубликован
+
+На GitHub файл `.env` **отсутствует** — код опубликован, ключ не утёк:
+
+![Страница репозитория GitHub](screenshots/09_github_repo_page.png)
+
 ## Что демонстрирует ДЗ
 
 - **База:** `.env` + `.gitignore`, зависимости в `requirements.txt`, функции
