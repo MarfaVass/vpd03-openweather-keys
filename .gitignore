@@ -1,0 +1,11 @@
+# Секреты - в репозиторий не попадают
+.env
+
+# Кэш приложения и мусор Python
+weather_cache.json
+__pycache__/
+venv/
+.venv/
+
+# Служебное VS Code
+.vscode/
